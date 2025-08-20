@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Jae'vyon 👋
 
-<!--
-**J-Bronson/J-Bronson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+Currently taking CSC-113 AI Fundamentals and learning to collaborate with AI tools!
 
-Here are some ideas to get you started:
+## My Foo 🎯
+i am an athlete i play basketball and plan on going to a university too hoop
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- 🤖 AI collaboration and prompt engineering
+- 🐙 GitHub workflows and version control
+- 💡 Building my first AI assistants
+
+## Fun Fact
+i have 13 tatoos
+
+## Find Me
+- 📫 Right here on GitHub!
